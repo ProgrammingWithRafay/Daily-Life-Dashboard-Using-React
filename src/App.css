@@ -1,0 +1,186 @@
+.app-bg {
+  background-color: #f0f2f5;
+  min-height: 100vh;
+}
+
+.main-content {
+  padding: 25px;
+}
+
+.bottom-section {
+  display: flex;
+  gap: 40px;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+
+/* navbar */
+.navbar {
+  background-color: #1a1a2e;
+  padding: 15px 25px;
+}
+
+.navbar h1 {
+  color: white;
+  margin: 0;
+  font-size: 20px;
+}
+
+/* routine cards */
+.cards-wrapper {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+/* card */
+.card {
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 15px;
+  margin: 10px;
+  background-color: white;
+  width: 200px;
+}
+
+.card h3 {
+  margin: 0 0 8px 0;
+  font-size: 16px;
+}
+
+.card p {
+  font-size: 13px;
+  color: #666;
+  margin-bottom: 10px;
+}
+
+.badgeDone {
+  background-color: #d4edda;
+  color: #155724;
+  padding: 3px 10px;
+  border-radius: 10px;
+  font-size: 12px;
+}
+
+.badgePending {
+  background-color: #fff3cd;
+  color: #856404;
+  padding: 3px 10px;
+  border-radius: 10px;
+  font-size: 12px;
+}
+
+/* habit tracker */
+.habitBox {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 14px;
+  margin-bottom: 8px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background-color: #f9f9f9;
+  width: 280px;
+}
+
+.habitBox.done {
+  background-color: #d4edda;
+}
+
+.habitBox.done span {
+  text-decoration: line-through;
+  color: #888;
+}
+
+.habitName {
+  font-size: 14px;
+}
+
+.myBtn {
+  background-color: #555;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  padding: 5px 10px;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+.habitBox.done .myBtn {
+  background-color: #28a745;
+}
+
+/* task manager */
+.taskInputRow {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.taskInput {
+  padding: 8px 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+  width: 220px;
+}
+
+.addBtn {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 8px 14px;
+  cursor: pointer;
+}
+
+.emptyMsg {
+  color: #aaa;
+  font-size: 13px;
+}
+
+.taskBox {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 9px 12px;
+  margin-bottom: 7px;
+  border: 1px solid #ddd;
+  border-radius: 7px;
+  background-color: white;
+  width: 320px;
+  cursor: pointer;
+}
+
+.taskBox.completed {
+  background-color: #d4edda;
+}
+
+.taskTxt {
+  flex: 1;
+  font-size: 14px;
+}
+
+.taskBox.completed .taskTxt {
+  text-decoration: line-through;
+  color: #999;
+}
+
+.taskStatus {
+  font-size: 11px;
+  font-weight: bold;
+  color: #888;
+}
+
+.taskBox.completed .taskStatus {
+  color: #28a745;
+}
+
+.deleteBtn {
+  background-color: #dc3545;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  padding: 4px 8px;
+  cursor: pointer;
+  font-size: 11px;
+}
